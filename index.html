@@ -1,0 +1,1909 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Projixo - Turning Ideas into Industry-Ready Software Projects. Academic, Hackathon, AI, Full-Stack, Real-Time Projects.">
+    <meta name="keywords"
+        content="software projects, final year projects, AI projects, hackathon, full-stack development">
+    <meta name="author" content="Projixo">
+    <title>Projixo | Industry-Ready Software Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <!-- Image Logo -->
+                <img src="Projixo.png" alt="Projixo Logo" class="loader-logo-img">
+                <div class="loader-bar">
+                    <div class="loader-progress"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <!-- Image Logo -->
+                <img src="Projixo_logo.png" alt="Projixo Logo" class="nav-logo-img">
+                <span class="logo-text">Projixo</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#tech-stack" class="nav-link">Tech Stack</a></li>
+                <li><a href="#order" class="nav-link">Order</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-gradient"></div>
+        <div class="hero-content">
+            <div class="hero-badge animate-fade-up">
+                <span class="badge-dot"></span>
+                <span>Trusted by 100+ Students & Startups</span>
+            </div>
+            <h1 class="hero-title animate-fade-up">
+                Turning Ideas into<br>
+                <span class="gradient-text">Industry-Ready</span><br>
+                Software Projects
+            </h1>
+            <p class="hero-subtitle animate-fade-up">
+                Academic • Hackathon • AI • Full-Stack • Real-Time
+            </p>
+            <div class="hero-buttons animate-fade-up">
+                <a href="#order" class="btn btn-primary">
+                    <span>Request a Project</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <span>Talk to an Expert</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+                    </svg>
+                </a>
+            </div>
+            <div class="hero-stats animate-fade-up">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="500">20</span>
+                    <span class="stat-label">Projects Delivered</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="150">20</span>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="98">97%</span>
+                    <span class="stat-label">Success Rate %</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="scroll-indicator">
+                <div class="scroll-arrow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Us</span>
+                <h2 class="section-title">Who is <span class="gradient-text">Projixo</span>?</h2>
+                <p class="section-subtitle">Your trusted partner in building exceptional software projects</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <div class="about-card glass-card animate-on-scroll">
+                        <div class="about-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M12 6v6l4 2" />
+                            </svg>
+                        </div>
+                        <h3>Who We Are</h3>
+                        <p>Projixo is a premier software project designing company dedicated to transforming innovative
+                            ideas into fully functional, industry-ready software solutions. Founded by passionate
+                            technologists, we bridge the gap between academic learning and real-world application.</p>
+                    </div>
+                    <div class="about-card glass-card animate-on-scroll">
+                        <div class="about-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                                <polyline points="2 17 12 22 22 17" />
+                                <polyline points="2 12 12 17 22 12" />
+                            </svg>
+                        </div>
+                        <h3>What We Do</h3>
+                        <p>We specialize in crafting bespoke software projects spanning AI/ML, full-stack development,
+                            data science, real-time systems, and more. From final year projects to hackathon solutions
+                            and enterprise-grade applications, we deliver excellence at every level.</p>
+                    </div>
+                    <div class="about-card glass-card animate-on-scroll">
+                        <div class="about-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                <path d="M9 12l2 2 4-4" />
+                            </svg>
+                        </div>
+                        <h3>Why Trust Projixo</h3>
+                        <p>Students, startups, and companies choose Projixo for our unwavering commitment to quality,
+                            deep customization capabilities, comprehensive mentorship, hands-on guidance, and timely
+                            delivery. We don't just build projects; we build success stories.</p>
+                    </div>
+                </div>
+                <div class="about-visual animate-on-scroll">
+                    <div class="visual-card glass-card">
+                        <div class="code-window">
+                            <div class="code-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <div class="code-body">
+                                <pre><code><span class="keyword">const</span> projixo = {
+    <span class="property">quality</span>: <span class="string">"Premium"</span>,
+    <span class="property">support</span>: <span class="string">"24/7"</span>,
+    <span class="property">delivery</span>: <span class="string">"On-Time"</span>,
+    <span class="property">guidance</span>: <span class="boolean">true</span>,
+    
+    <span class="function">buildProject</span>(<span class="param">idea</span>) {
+        <span class="keyword">return</span> <span class="string">`Industry-Ready 
+        ${idea}`</span>;
+    }
+};</code></pre>
+                            </div>
+                        </div>
+                        <div class="floating-badges">
+                            <span class="badge">Quality First</span>
+                            <span class="badge">Custom Solutions</span>
+                            <span class="badge">Expert Guidance</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Services</span>
+                <h2 class="section-title">What We <span class="gradient-text">Offer</span></h2>
+                <p class="section-subtitle">Comprehensive project solutions tailored to your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card glass-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                            <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                        </svg>
+                    </div>
+                    <h3>Final Year Projects</h3>
+                    <p>Major, Minor & Mini projects designed to meet academic excellence standards and industry
+                        requirements.</p>
+                    <div class="service-tags">
+                        <span>Major</span>
+                        <span>Minor</span>
+                        <span>Mini</span>
+                    </div>
+                </div>
+                <div class="service-card glass-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path
+                                d="M12 2a2 2 0 012 2c0 .74-.4 1.39-1 1.73V7h1a7 7 0 017 7h1a1 1 0 011 1v3a1 1 0 01-1 1h-1v1a2 2 0 01-2 2H5a2 2 0 01-2-2v-1H2a1 1 0 01-1-1v-3a1 1 0 011-1h1a7 7 0 017-7h1V5.73c-.6-.34-1-.99-1-1.73a2 2 0 012-2z" />
+                            <circle cx="8" cy="14" r="1" />
+                            <circle cx="16" cy="14" r="1" />
+                        </svg>
+                    </div>
+                    <h3>AI-Based Projects</h3>
+                    <p>Cutting-edge artificial intelligence solutions including machine learning, deep learning, and NLP
+                        applications.</p>
+                    <div class="service-tags">
+                        <span>ML</span>
+                        <span>DL</span>
+                        <span>NLP</span>
+                    </div>
+                </div>
+                <div class="service-card glass-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                            <path d="M2 17l10 5 10-5" />
+                            <path d="M2 12l10 5 10-5" />
+                        </svg>
+                    </div>
+                    <h3>Hackathon Projects</h3>
+                    <p>Rapid prototype development with innovative features designed to win competitions and impress
+                        judges.</p>
+                    <div class="service-tags">
+                        <span>Rapid Dev</span>
+                        <span>Innovation</span>
+                    </div>
+                </div>
+                <div class="service-card glass-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                            <line x1="8" y1="21" x2="16" y2="21" />
+                            <line x1="12" y1="17" x2="12" y2="21" />
+                        </svg>
+                    </div>
+                    <h3>Company-Based Projects</h3>
+                    <p>Enterprise-grade solutions tailored to specific business requirements and industry standards.</p>
+                    <div class="service-tags">
+                        <span>Enterprise</span>
+                        <span>Scalable</span>
+                    </div>
+                </div>
+                <div class="service-card glass-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path
+                                d="M9.5 2A2.5 2.5 0 0112 4.5V5a2 2 0 012 2v1a2 2 0 01-2 2H6a2 2 0 01-2-2V7a2 2 0 012-2v-.5A2.5 2.5 0 018.5 2h1z" />
+                            <path d="M6 10v8a2 2 0 002 2h8a2 2 0 002-2v-8" />
+                            <circle cx="12" cy="15" r="2" />
+                        </svg>
+                    </div>
+                    <h3>Science Exhibition Projects</h3>
+                    <p>Interactive and visually appealing projects perfect for science fairs and educational
+                        exhibitions.</p>
+                    <div class="service-tags">
+                        <span>Interactive</span>
+                        <span>Educational</span>
+                    </div>
+                </div>
+                <div class="service-card glass-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <circle cx="12" cy="8" r="6" />
+                            <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+                        </svg>
+                    </div>
+                    <h3>Project Competition Solutions</h3>
+                    <p>Award-winning project designs optimized for competitions with unique features and documentation.
+                    </p>
+                    <div class="service-tags">
+                        <span>Award-Winning</span>
+                        <span>Unique</span>
+                    </div>
+                </div>
+                <div class="service-card glass-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <rect x="3" y="3" width="18" height="18" rx="2" />
+                            <path d="M3 9h18" />
+                            <path d="M9 21V9" />
+                        </svg>
+                    </div>
+                    <h3>Full-Stack Projects</h3>
+                    <p>Complete end-to-end solutions with robust frontend, backend, and database integration.</p>
+                    <div class="service-tags">
+                        <span>Frontend</span>
+                        <span>Backend</span>
+                        <span>Database</span>
+                    </div>
+                </div>
+                <div class="service-card glass-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10" />
+                            <line x1="2" y1="12" x2="22" y2="12" />
+                            <path
+                                d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" />
+                        </svg>
+                    </div>
+                    <h3>Website Development</h3>
+                    <p>Modern, responsive websites with stunning UI/UX design and optimal performance.</p>
+                    <div class="service-tags">
+                        <span>Responsive</span>
+                        <span>Modern UI</span>
+                    </div>
+                </div>
+                <div class="service-card glass-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path
+                                d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
+                            <polyline points="7.5 4.21 12 6.81 16.5 4.21" />
+                            <polyline points="7.5 19.79 7.5 14.6 3 12" />
+                            <polyline points="21 12 16.5 14.6 16.5 19.79" />
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                            <line x1="12" y1="22.08" x2="12" y2="12" />
+                        </svg>
+                    </div>
+                    <h3>Data Science Projects</h3>
+                    <p>Data-driven insights and predictive analytics using advanced statistical methods.</p>
+                    <div class="service-tags">
+                        <span>Analytics</span>
+                        <span>Predictive</span>
+                    </div>
+                </div>
+                <div class="service-card glass-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <line x1="18" y1="20" x2="18" y2="10" />
+                            <line x1="12" y1="20" x2="12" y2="4" />
+                            <line x1="6" y1="20" x2="6" y2="14" />
+                            <line x1="2" y1="20" x2="22" y2="20" />
+                        </svg>
+                    </div>
+                    <h3>Data Analytics Projects</h3>
+                    <p>Business intelligence dashboards and visualization solutions for data-driven decisions.</p>
+                    <div class="service-tags">
+                        <span>BI</span>
+                        <span>Dashboards</span>
+                    </div>
+                </div>
+                <div class="service-card glass-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                        </svg>
+                    </div>
+                    <h3>Real-Time Projects</h3>
+                    <p>Live data processing systems with instant updates, WebSocket integration, and real-time
+                        analytics.</p>
+                    <div class="service-tags">
+                        <span>Live Data</span>
+                        <span>WebSocket</span>
+                    </div>
+                </div>
+                <div class="service-card glass-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <ellipse cx="12" cy="5" rx="9" ry="3" />
+                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                        </svg>
+                    </div>
+                    <h3>Database Projects</h3>
+                    <p>Optimized database architecture, complex queries, and data management solutions.</p>
+                    <div class="service-tags">
+                        <span>SQL</span>
+                        <span>NoSQL</span>
+                        <span>Optimization</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Done Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Done Projects & <span class="gradient-text">Live Case Studies</span></h2>
+                <p class="section-subtitle">Explore our successfully delivered projects across various domains</p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1: PramaanX -->
+                <div class="project-card glass-card animate-on-scroll">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <span class="project-status">Completed</span>
+                        </div>
+                        <!-- Project Image -->
+                        <img src="PramannX.png" alt="PramaanX Project" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <h3>PramaanX</h3>
+                        <p class="project-subtitle">Intelligent Voter Authentication and Verification System</p>
+                        <p class="project-description">Advanced biometric authentication system with multi-layer fraud
+                            prevention and secure voting mechanisms ensuring electoral integrity.</p>
+                        <div class="project-tech">
+                            <span>Biometrics</span>
+                            <span>Security</span>
+                            <span>ML</span>
+                        </div>
+                        <div class="project-impact">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            <span>Enhanced Election Security</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: NyayaInsight -->
+                <div class="project-card glass-card animate-on-scroll">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <span class="project-status">Completed</span>
+                        </div>
+                        <!-- Project Image -->
+                        <img src="Nyayainsight.png" alt="NyayaInsight Project" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <h3>NyayaInsight</h3>
+                        <p class="project-subtitle">AI-Powered Legal Analysis and Case Insight Platform</p>
+                        <p class="project-description">Revolutionary judicial data analysis platform leveraging
+                            NLP-based insights for comprehensive legal case understanding and prediction.</p>
+                        <div class="project-tech">
+                            <span>NLP</span>
+                            <span>AI</span>
+                            <span>Analytics</span>
+                        </div>
+                        <div class="project-impact">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            <span>Legal Process Optimization</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Electro Detector -->
+                <div class="project-card glass-card animate-on-scroll">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <span class="project-status">Completed</span>
+                        </div>
+                        <!-- Project Image -->
+                        <img src="Electro_Detector.png" alt="Electro Detector Project" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <h3>Electro Detector</h3>
+                        <p class="project-subtitle">Smart Electronic Fault and Detection System</p>
+                        <p class="project-description">IoT-enabled sensor-based anomaly detection system for real-time
+                            monitoring and predictive maintenance of electronic systems.</p>
+                        <div class="project-tech">
+                            <span>IoT</span>
+                            <span>Sensors</span>
+                            <span>ML</span>
+                        </div>
+                        <div class="project-impact">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            <span>Reduced Downtime by 60%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Hospital Queue & Bed Management -->
+                <div class="project-card glass-card animate-on-scroll">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <span class="project-status">Completed</span>
+                        </div>
+                        <!-- Project Image -->
+                        <img src="Hospitality.png" alt="Hospital Queue Management Project"
+                            class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <h3>Hospital Queue & Bed Management</h3>
+                        <p class="project-subtitle">Real-Time OPD Queue Tracking and Bed Availability System</p>
+                        <p class="project-description">Dynamic wait-time prediction system with comprehensive analytics
+                            dashboard for optimizing hospital resource allocation.</p>
+                        <div class="project-tech">
+                            <span>Real-Time</span>
+                            <span>Analytics</span>
+                            <span>Dashboard</span>
+                        </div>
+                        <div class="project-impact">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            <span>40% Wait Time Reduction</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Intelligent Face Authentication System -->
+                <div class="project-card glass-card animate-on-scroll">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <span class="project-status">Completed</span>
+                        </div>
+                        <!-- Project Image -->
+                        <img src="Crime.png" alt="Face Authentication Project"
+                            class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <h3>Intelligent Face Authentication System</h3>
+                        <p class="project-subtitle">AI-Based Facial Recognition for Identity & Crime Detection</p>
+                        <p class="project-description">Computer vision powered system with real-time alerts for identity
+                            verification and criminal detection applications.</p>
+                        <div class="project-tech">
+                            <span>Computer Vision</span>
+                            <span>Deep Learning</span>
+                            <span>Real-Time</span>
+                        </div>
+                        <div class="project-impact">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            <span>99.2% Accuracy Rate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: Coming Soon -->
+                <div class="project-card glass-card coming-soon animate-on-scroll">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <span class="project-status upcoming">Coming Soon</span>
+                        </div>
+                        <!-- Coming Soon Placeholder Image -->
+                        <img src="Coming_Soon.png" alt="Coming Soon" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <h3>More Projects Coming Soon</h3>
+                        <p class="project-subtitle">Expanding Our Portfolio</p>
+                        <p class="project-description">We're constantly working on innovative projects across various
+                            domains. Stay tuned for more groundbreaking solutions.</p>
+                        <div class="project-tech">
+                            <span>Innovation</span>
+                            <span>Excellence</span>
+                        </div>
+                        <div class="project-impact">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="12 6 12 12 16 14" />
+                            </svg>
+                            <span>Continuous Innovation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Tech Stack Section -->
+    <section class="tech-stack" id="tech-stack">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Technology</span>
+                <h2 class="section-title">Our <span class="gradient-text">Tech Stack</span></h2>
+                <p class="section-subtitle">Cutting-edge technologies powering our solutions</p>
+            </div>
+            <div class="tech-categories">
+                <!-- Languages -->
+                <div class="tech-category animate-on-scroll">
+                    <h3 class="category-title">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="16 18 22 12 16 6" />
+                            <polyline points="8 6 2 12 8 18" />
+                        </svg>
+                        Languages
+                    </h3>
+                    <div class="tech-grid">
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon python">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <linearGradient id="python-original-a" gradientUnits="userSpaceOnUse" x1="70.252"
+                                        y1="1237.476" x2="170.659" y2="1151.089"
+                                        gradientTransform="matrix(.563 0 0 -.568 -29.215 707.817)">
+                                        <stop offset="0" stop-color="#5A9FD4" />
+                                        <stop offset="1" stop-color="#306998" />
+                                    </linearGradient>
+                                    <linearGradient id="python-original-b" gradientUnits="userSpaceOnUse" x1="209.474"
+                                        y1="1098.811" x2="173.62" y2="1149.537"
+                                        gradientTransform="matrix(.563 0 0 -.568 -29.215 707.817)">
+                                        <stop offset="0" stop-color="#FFD43B" />
+                                        <stop offset="1" stop-color="#FFE873" />
+                                    </linearGradient>
+                                    <path fill="url(#python-original-a)"
+                                        d="M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-13.46 4.313-15.426 12.521-2.268 9.405-2.368 15.275 0 25.096 1.755 7.311 5.947 12.519 13.124 12.519h8.491V67.234c0-8.151 7.051-15.34 15.426-15.34h24.665c6.866 0 12.346-5.654 12.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zM50.037 9.557c2.55 0 4.634 2.117 4.634 4.721 0 2.593-2.083 4.69-4.634 4.69-2.56 0-4.633-2.097-4.633-4.69-.001-2.604 2.073-4.721 4.633-4.721z" />
+                                    <path fill="url(#python-original-b)"
+                                        d="M91.682 28.38v10.966c0 8.5-7.208 15.655-15.426 15.655H51.591c-6.756 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.628 12.346 12.547 7.816 2.297 15.312 2.713 24.665 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H63.938v-3.138h37.012c7.176 0 9.852-5.005 12.348-12.519 2.578-7.735 2.467-15.174 0-25.096-1.774-7.145-5.161-12.521-12.348-12.521h-9.268zM77.809 87.927c2.561 0 4.634 2.097 4.634 4.692 0 2.602-2.074 4.719-4.634 4.719-2.55 0-4.633-2.117-4.633-4.719 0-2.595 2.083-4.692 4.633-4.692z" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">Python</span>
+                        </div>
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon r-lang">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <path fill="#276DC2"
+                                        d="M64 19.384C33.056 19.384 8 37.855 8 60.672c0 22.816 25.056 41.287 56 41.287 30.943 0 56-18.47 56-41.287 0-22.817-25.057-41.288-56-41.288zm.048 77.472c-27.312 0-49.456-16.219-49.456-36.232 0-20.012 22.144-36.232 49.456-36.232s49.457 16.22 49.457 36.232c0 20.013-22.145 36.232-49.457 36.232z" />
+                                    <path fill="#276DC2"
+                                        d="M88.653 76.262c-.064-.128-6.528-12.704-6.528-12.704s5.632-1.216 9.728-6.912c4.479-6.239 3.264-16.128-2.688-22.176-5.472-5.568-13.472-6.848-21.696-6.848H36.916v57.6h14.528V60.438h11.136l9.728 18.784h15.936l-2.464-4.736 2.88 1.776zm-29.12-21.344V39.334h10.24c4.8 0 10.304 1.056 12.16 6.464 1.408 4.096-.32 8.384-4.8 9.632-2.816.768-6.016.448-8.896.448l-8.704.04z" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">R</span>
+                        </div>
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon sql">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <path fill="#00758F"
+                                        d="M64 20c-30.928 0-56 10.745-56 24v40c0 13.255 25.072 24 56 24s56-10.745 56-24V44c0-13.255-25.072-24-56-24zm0 8c25.405 0 46 8.06 46 18s-20.595 18-46 18-46-8.06-46-18 20.595-18 46-18zM18 84V62.063C27.822 70.086 44.6 75 64 75s36.178-4.914 46-12.938V84c0 9.94-20.595 18-46 18S18 93.94 18 84z" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">SQL</span>
+                        </div>
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon javascript">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <path fill="#F0DB4F" d="M1.408 1.408h125.184v125.185H1.408z" />
+                                    <path fill="#323330"
+                                        d="M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981-3.832-1.761-8.104-3.022-9.377-5.926-.452-1.69-.512-2.642-.226-3.665.821-3.32 4.784-4.355 7.925-3.403 2.023.678 3.938 2.237 5.093 4.724 5.402-3.498 5.391-3.475 9.163-5.879-1.381-2.141-2.118-3.129-3.022-4.045-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.748-8.877 5.235-5.926 6.724-4.236 18.492 2.975 23.335 7.104 5.332 17.54 6.545 18.873 11.531 1.297 6.104-4.486 8.08-10.234 7.378-4.236-.881-6.592-3.034-9.139-6.949-4.688 2.713-4.688 2.713-9.508 5.485 1.143 2.499 2.344 3.63 4.26 5.795 9.068 9.198 31.76 8.746 35.83-5.176.165-.478 1.261-3.666.38-8.581zM69.462 58.943H57.753l-.048 30.272c0 6.438.333 12.34-.714 14.149-1.713 3.558-6.152 3.117-8.175 2.427-2.059-1.012-3.106-2.451-4.319-4.485-.333-.584-.583-1.036-.667-1.071l-9.52 5.83c1.583 3.249 3.915 6.069 6.902 7.901 4.462 2.678 10.459 3.499 16.731 2.059 4.082-1.189 7.604-3.652 9.448-7.401 2.666-4.915 2.094-10.864 2.07-17.444.06-10.735.001-21.468.001-32.237z" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frontend -->
+                <div class="tech-category animate-on-scroll">
+                    <h3 class="category-title">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                            <line x1="3" y1="9" x2="21" y2="9" />
+                            <line x1="9" y1="21" x2="9" y2="9" />
+                        </svg>
+                        Frontend
+                    </h3>
+                    <div class="tech-grid">
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon html">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <path fill="#E44D26"
+                                        d="M19.037 113.876L9.032 1.661h109.936l-10.016 112.198-45.019 12.48z" />
+                                    <path fill="#F16529" d="M64 116.8l36.378-10.086 8.559-95.878H64z" />
+                                    <path fill="#EBEBEB"
+                                        d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64zm0 35.743l-.061.017-15.327-4.14-.979-10.975H33.816l1.928 21.609 28.193 7.826.063-.017z" />
+                                    <path fill="#fff"
+                                        d="M63.952 52.455v13.763h16.947l-1.597 17.849-15.35 4.143v14.319l28.215-7.82.207-2.325 3.234-36.233.335-3.696h-3.708zm0-27.856v13.762h33.244l.276-3.092.628-6.978.329-3.692z" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">HTML5</span>
+                        </div>
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon css">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <path fill="#1572B6"
+                                        d="M18.814 114.123L8.76 1.352h110.48l-10.064 112.754-45.243 12.543z" />
+                                    <path fill="#33A9DC" d="M64.001 117.062l36.559-10.136 8.601-96.354h-45.16z" />
+                                    <path fill="#fff"
+                                        d="M64.001 51.429h18.302l1.264-14.163H64.001V23.435h34.682l-.332 3.711-3.4 38.114H64.001z" />
+                                    <path fill="#EBEBEB"
+                                        d="M64.083 87.349l-.061.018-15.403-4.159-.985-11.031H33.752l1.937 21.717 28.331 7.863.063-.018z" />
+                                    <path fill="#fff"
+                                        d="M81.127 64.675l-1.666 18.522-15.426 4.164v14.39l28.354-7.858.208-2.337 2.406-26.881z" />
+                                    <path fill="#EBEBEB"
+                                        d="M64.048 23.435v13.831H30.64l-.277-3.108-.63-7.012-.331-3.711zm-.047 27.994v13.831H48.792l-.277-3.108-.631-7.012-.33-3.711z" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">CSS3</span>
+                        </div>
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon javascript">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <path fill="#F0DB4F" d="M1.408 1.408h125.184v125.185H1.408z" />
+                                    <path fill="#323330"
+                                        d="M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981-3.832-1.761-8.104-3.022-9.377-5.926-.452-1.69-.512-2.642-.226-3.665.821-3.32 4.784-4.355 7.925-3.403 2.023.678 3.938 2.237 5.093 4.724 5.402-3.498 5.391-3.475 9.163-5.879-1.381-2.141-2.118-3.129-3.022-4.045-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.748-8.877 5.235-5.926 6.724-4.236 18.492 2.975 23.335 7.104 5.332 17.54 6.545 18.873 11.531 1.297 6.104-4.486 8.08-10.234 7.378-4.236-.881-6.592-3.034-9.139-6.949-4.688 2.713-4.688 2.713-9.508 5.485 1.143 2.499 2.344 3.63 4.26 5.795 9.068 9.198 31.76 8.746 35.83-5.176.165-.478 1.261-3.666.38-8.581zM69.462 58.943H57.753l-.048 30.272c0 6.438.333 12.34-.714 14.149-1.713 3.558-6.152 3.117-8.175 2.427-2.059-1.012-3.106-2.451-4.319-4.485-.333-.584-.583-1.036-.667-1.071l-9.52 5.83c1.583 3.249 3.915 6.069 6.902 7.901 4.462 2.678 10.459 3.499 16.731 2.059 4.082-1.189 7.604-3.652 9.448-7.401 2.666-4.915 2.094-10.864 2.07-17.444.06-10.735.001-21.468.001-32.237z" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="tech-category animate-on-scroll">
+                    <h3 class="category-title">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="2" width="20" height="8" rx="2" ry="2" />
+                            <rect x="2" y="14" width="20" height="8" rx="2" ry="2" />
+                            <line x1="6" y1="6" x2="6.01" y2="6" />
+                            <line x1="6" y1="18" x2="6.01" y2="18" />
+                        </svg>
+                        Backend
+                    </h3>
+                    <div class="tech-grid">
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon flask">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <path fill="#ffffff"
+                                        d="M107.5 98.875c-5.25-5.875-17.125-9.875-24.5-12.25 1.25-.625 2.5-1.25 3.625-2 10.875-7.375 17.25-17.75 17.25-28.125 0-8.375-4-16.75-10.875-23.25C85.5 26.125 74.5 22.25 62.375 22.25c-8.375 0-16.5 1.75-24 5.125-.375.125-.625.25-1 .375-.25.125-.5.25-.875.375-5.875 2.75-11.25 6.5-15.625 11C15.125 45.5 12 53.625 12 62.5c0 10.375 6.375 20.75 17.25 28.125 1.125.75 2.375 1.375 3.625 2-7.375 2.375-19.25 6.375-24.5 12.25-1.5 1.625-1.75 4.125-.625 6s3.375 2.625 5.5 1.875c0 0 15.75-5.25 26.75-6.625.5-.125 1-.125 1.5-.125h3c.5 0 1 0 1.5.125 11 1.375 26.75 6.625 26.75 6.625 2.125.75 4.375-.125 5.5-1.875s.875-4.375-.625-6zM44 72.5l-7.375-24.625c-.625-2.125.5-4.375 2.625-5s4.375.5 5 2.625l4.625 15.375 4.625-15.375c.625-2.125 2.875-3.25 5-2.625s3.25 2.875 2.625 5L53.75 72.5c-.625 2.125-2.875 3.25-5 2.625-1.75-.5-2.875-2-3-3.75-.125 1.75-1.375 3.25-3 3.75-2.125.625-4.375-.5-5-2.625z" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">Flask</span>
+                        </div>
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon django">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <path fill="#003A2B"
+                                        d="M59.448 0h20.93v96.88c-10.737 2.04-18.62 2.855-27.2 2.855-25.552 0-38.87-11.55-38.87-33.705 0-21.343 14.135-35.2 36.015-35.2 3.398 0 5.98.27 9.125 1.08V0zm0 49.27c-2.446-.815-4.48-1.09-7.063-1.09-10.6 0-16.717 6.523-16.717 17.943 0 11.15 5.845 17.26 16.582 17.26 2.31 0 4.21-.136 7.198-.543V49.27zM113.672 32.32V80.08c0 16.467-1.225 24.36-4.89 31.165-3.4 6.52-7.87 10.62-17.13 15.1l-19.473-9.24c9.26-4.075 13.73-7.9 16.71-13.87 3.12-6.11 4.21-13.2 4.21-30.985V32.32h20.573zM92.56 0h20.93v20.66H92.56z" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">Django</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data -->
+                <div class="tech-category animate-on-scroll">
+                    <h3 class="category-title">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <ellipse cx="12" cy="5" rx="9" ry="3" />
+                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                        </svg>
+                        Data
+                    </h3>
+                    <div class="tech-grid">
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon pandas">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <path fill="#130754"
+                                        d="M49.493 32.5h14.206v21.047H49.493zm0 42.094h14.206v21.312H49.493zM49.493 53.547h14.206v10.39H49.493zm14.206-53.047H49.493v21.047h14.206zm14.73 32h14.206v21.047H78.429zm0 42.094h14.206v21.312H78.429zm0-21.047h14.206v10.39H78.429zm14.206-53.047H78.429v21.047h14.206zM35.018 86.406h14.206v21.312H35.018zm0-42.359h14.206v21.047H35.018zm0-21.047h14.206v10.39H35.018zm14.206 74.5H35.018v21.312h14.206z" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">Pandas</span>
+                        </div>
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon numpy">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <path fill="#4DABCF"
+                                        d="M63.107 18.176l-28.88 14.2v28.6l28.88 14.2 28.88-14.2v-28.6z" />
+                                    <path fill="#4D77CF" d="M63.107 75.176l-28.88 14.2v28.6l28.88-14.2z" />
+                                    <path fill="#4DABCF" d="M63.107 75.176l28.88 14.2v28.6l-28.88-14.2z" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">NumPy</span>
+                        </div>
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon sql">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <path fill="#00758F"
+                                        d="M64 20c-30.928 0-56 10.745-56 24v40c0 13.255 25.072 24 56 24s56-10.745 56-24V44c0-13.255-25.072-24-56-24zm0 8c25.405 0 46 8.06 46 18s-20.595 18-46 18-46-8.06-46-18 20.595-18 46-18zM18 84V62.063C27.822 70.086 44.6 75 64 75s36.178-4.914 46-12.938V84c0 9.94-20.595 18-46 18S18 93.94 18 84z" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">SQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI & ML -->
+                <div class="tech-category animate-on-scroll">
+                    <h3 class="category-title">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M12 2a2 2 0 012 2c0 .74-.4 1.39-1 1.73V7h1a7 7 0 017 7h1a1 1 0 011 1v3a1 1 0 01-1 1h-1v1a2 2 0 01-2 2H5a2 2 0 01-2-2v-1H2a1 1 0 01-1-1v-3a1 1 0 011-1h1a7 7 0 017-7h1V5.73c-.6-.34-1-.99-1-1.73a2 2 0 012-2z" />
+                        </svg>
+                        AI & ML
+                    </h3>
+                    <div class="tech-grid">
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon sklearn">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <circle fill="#F89939" cx="64" cy="64" r="60" stroke="#F89939" stroke-width="2"
+                                        fill-opacity="0.2" />
+                                    <circle fill="#3499CD" cx="64" cy="64" r="45" stroke="#3499CD" stroke-width="2"
+                                        fill-opacity="0.3" />
+                                    <circle fill="#F89939" cx="64" cy="64" r="26" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">Scikit-learn</span>
+                        </div>
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon tensorflow">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <path fill="#FF6F00"
+                                        d="M64.142 102.96H39.24V78.522l24.903 14.378zm0-68.192L14.383 64.003v50.704H1.972V54.472L64.142 17.49l62.17 36.984v60.235h-12.39V63.963zm48.058 25.58v-.003l-48.058-27.758L15.99 60.33l47.936 27.694z" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">TensorFlow</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Logic -->
+                <div class="tech-category animate-on-scroll">
+                    <h3 class="category-title">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                            <path d="M2 17l10 5 10-5" />
+                            <path d="M2 12l10 5 10-5" />
+                        </svg>
+                        Logic
+                    </h3>
+                    <div class="tech-grid">
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon dsa">
+                                <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <rect x="3" y="3" width="7" height="7" rx="1" />
+                                    <rect x="14" y="3" width="7" height="7" rx="1" />
+                                    <rect x="3" y="14" width="7" height="7" rx="1" />
+                                    <rect x="14" y="14" width="7" height="7" rx="1" />
+                                    <path d="M10 6.5h4M6.5 10v4M17.5 10v4M10 17.5h4" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">DSA</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visualization -->
+                <div class="tech-category animate-on-scroll">
+                    <h3 class="category-title">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="18" y1="20" x2="18" y2="10" />
+                            <line x1="12" y1="20" x2="12" y2="4" />
+                            <line x1="6" y1="20" x2="6" y2="14" />
+                        </svg>
+                        Visualization
+                    </h3>
+                    <div class="tech-grid">
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon chartjs">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <path fill="#FF6384"
+                                        d="M64 14c27.6 0 50 22.4 50 50s-22.4 50-50 50S14 91.6 14 64 36.4 14 64 14z" />
+                                    <path fill="#36A2EB"
+                                        d="M64 24c22.1 0 40 17.9 40 40s-17.9 40-40 40S24 86.1 24 64 41.9 24 64 24z" />
+                                    <path fill="#FFCE56"
+                                        d="M64 34c16.6 0 30 13.4 30 30S80.6 94 64 94 34 80.6 34 64s13.4-30 30-30z" />
+                                    <path fill="#4BC0C0"
+                                        d="M64 44c11 0 20 9 20 20s-9 20-20 20-20-9-20-20 9-20 20-20z" />
+                                    <circle fill="#fff" cx="64" cy="64" r="10" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">Chart.js</span>
+                        </div>
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon matplotlib">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <circle fill="#11557C" cx="64" cy="64" r="60" />
+                                    <path fill="#fff" d="M64 20v88M20 64h88M34 34l60 60M94 34L34 94" stroke="#fff"
+                                        stroke-width="4" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">Matplotlib</span>
+                        </div>
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon r-vis">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <path fill="#276DC2"
+                                        d="M64 19.384C33.056 19.384 8 37.855 8 60.672c0 22.816 25.056 41.287 56 41.287 30.943 0 56-18.47 56-41.287 0-22.817-25.057-41.288-56-41.288z" />
+                                    <ellipse fill="#fff" cx="64" cy="60" rx="36" ry="22" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">R Visualization</span>
+                        </div>
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon excel">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <path fill="#217346"
+                                        d="M116.4 16H76V0H11.6C5.2 0 0 5.2 0 11.6v104.8C0 122.8 5.2 128 11.6 128h104.8c6.4 0 11.6-5.2 11.6-11.6V27.6L116.4 16z" />
+                                    <path fill="#33C481" d="M76 0v27.6h51.6L116.4 16 76 0z" />
+                                    <path fill="#fff"
+                                        d="M28 40h20l12 20 12-20h20L72 68l22 32H72L60 78 48 100H28l22-32L28 40z" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">Excel</span>
+                        </div>
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon powerbi">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <path fill="#F2C811" d="M90 20h20v88H90z" />
+                                    <path fill="#F2C811" d="M54 40h20v68H54z" fill-opacity="0.8" />
+                                    <path fill="#F2C811" d="M18 60h20v48H18z" fill-opacity="0.6" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">Power BI</span>
+                        </div>
+                        <div class="tech-item glass-card">
+                            <div class="tech-icon tableau">
+                                <svg viewBox="0 0 128 128" width="48" height="48">
+                                    <path fill="#E97627" d="M62 0h4v30h30v4H66v30h-4V34H32v-4h30z" />
+                                    <path fill="#C72037" d="M32 34h4v26h26v4H36v26h-4V64H6v-4h26z" />
+                                    <path fill="#5B879B" d="M92 34h4v26h26v4H96v26h-4V64H66v-4h26z" />
+                                    <path fill="#E97627" d="M62 64h4v30h30v4H66v30h-4V98H32v-4h30z" />
+                                </svg>
+                            </div>
+                            <span class="tech-name">Tableau</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section class="order-section" id="order">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get Started</span>
+                <h2 class="section-title">Request Your <span class="gradient-text">Project</span></h2>
+                <p class="section-subtitle">Fill out the form below and we'll get back to you within 24 hours</p>
+            </div>
+            <div class="order-container">
+                <div class="order-info animate-on-scroll">
+                    <div class="info-card glass-card">
+                        <h3>Why Choose Projixo?</h3>
+                        <ul class="info-list">
+                            <li>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                                    <polyline points="22 4 12 14.01 9 11.01" />
+                                </svg>
+                                <span>100% Custom Projects</span>
+                            </li>
+                            <li>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                                    <polyline points="22 4 12 14.01 9 11.01" />
+                                </svg>
+                                <span>Complete Documentation</span>
+                            </li>
+                            <li>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                                    <polyline points="22 4 12 14.01 9 11.01" />
+                                </svg>
+                                <span>24/7 Support & Guidance</span>
+                            </li>
+                            <li>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                                    <polyline points="22 4 12 14.01 9 11.01" />
+                                </svg>
+                                <span>Affordable Pricing</span>
+                            </li>
+                            <li>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                                    <polyline points="22 4 12 14.01 9 11.01" />
+                                </svg>
+                                <span>On-Time Delivery</span>
+                            </li>
+                            <li>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                                    <polyline points="22 4 12 14.01 9 11.01" />
+                                </svg>
+                                <span>Free Modifications</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="contact-quick glass-card">
+                        <h3>Quick Contact</h3>
+                        <a href="mailto:projixotechnologies@gmail.com" class="quick-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                            <span>projixotechnologies@gmail.com</span>
+                        </a>
+                        <a href="tel:+919876543210" class="quick-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+                            </svg>
+                            <span>+91 70208 59930</span>
+                        </a>
+                    </div>
+                </div>
+                <form class="order-form glass-card animate-on-scroll" id="projectForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" required
+                                placeholder="Enter your full name">
+                            <span class="error-message"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactNumber">Contact Number *</label>
+                            <input type="tel" id="contactNumber" name="contactNumber" required
+                                placeholder="Enter your contact number">
+                            <span class="error-message"></span>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="Enter your email address">
+                            <span class="error-message"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="organization">University / College / Company *</label>
+                            <input type="text" id="organization" name="organization" required
+                                placeholder="Enter your organization">
+                            <span class="error-message"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="projectTitle">Project Title *</label>
+                        <input type="text" id="projectTitle" name="projectTitle" required
+                            placeholder="Enter your project title">
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="projectDescription">Project Description *</label>
+                        <textarea id="projectDescription" name="projectDescription" rows="4" required
+                            placeholder="Describe your project requirements in detail"></textarea>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="modifications">Required Modifications</label>
+                        <textarea id="modifications" name="modifications" rows="3"
+                            placeholder="Any specific modifications or customizations needed"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="comments">Additional Comments</label>
+                        <textarea id="comments" name="comments" rows="3"
+                            placeholder="Any additional comments or questions"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                        <span class="btn-text">Submit Request</span>
+                        <span class="btn-loader"></span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13" />
+                            <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+        <!-- Success Modal -->
+        <div class="success-modal" id="successModal">
+            <div class="modal-content glass-card">
+                <div class="success-icon">
+                    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                        <polyline points="22 4 12 14.01 9 11.01" />
+                    </svg>
+                </div>
+                <h3>Request Submitted Successfully!</h3>
+                <p>Thank you for reaching out. We've sent a confirmation email to your inbox. Our team will contact you
+                    within 24 hours.</p>
+                <button class="btn btn-primary" onclick="closeModal()">Close</button>
+            </div>
+        </div>
+        <!-- Error Modal -->
+        <div class="error-modal" id="errorModal">
+            <div class="modal-content glass-card">
+                <div class="error-icon">
+                    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10" />
+                        <line x1="15" y1="9" x2="9" y2="15" />
+                        <line x1="9" y1="9" x2="15" y2="15" />
+                    </svg>
+                </div>
+                <h3>Oops! Something went wrong</h3>
+                <p id="errorMessage">There was an error submitting your request. Please try again or contact us
+                    directly.</p>
+                <button class="btn btn-primary" onclick="closeErrorModal()">Try Again</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Our Clients <span class="gradient-text">Say</span></h2>
+                <p class="section-subtitle">Real feedback from our satisfied clients</p>
+            </div>
+            <div class="testimonials-wrapper">
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card glass-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                                </svg>
+                            </div>
+                            <p class="testimonial-text">"With the help of Projixo, our team won the Community Engagement Program Competition in our 3rd year. Their guidance, technical support, and clear, well-structured approach played a key role in shaping our project successfully from idea to execution. The mentorship we received greatly improved the overall quality and impact of our work. Highly recommended!"</p>
+                            <div class="testimonial-rating">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="Sanket.png"
+                                    alt="Rahul Sharma">
+                            </div>
+                            <div class="author-info">
+                                <h4>Sanket N. Thakare</h4>
+                                <p>Vice-Chairman (Student Chapter)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card glass-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                                </svg>
+                            </div>
+                            <p class="testimonial-text">"Projixo played a crucial role in helping me win the Web Development Competition. Their technical guidance, structured approach, and strong attention to detail made a significant difference throughout the development process. From planning to final execution, their support ensured a high-quality outcome. I highly recommend Projixo to anyone aiming for excellence in web development!"</p>
+                            <div class="testimonial-rating">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="Anand.png"
+                                    alt="Priya Patel">
+                            </div>
+                            <div class="author-info">
+                                <h4>Anand Ingle</h4>
+                                <p>AI&DS Student, PRPCEM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card glass-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                                </svg>
+                            </div>
+                            <p class="testimonial-text">"With the guidance and technical support from Projixo, I successfully qualified for the hackathon round. Their structured mentorship, problem-solving approach, and attention to detail helped me develop a strong solution and improve my overall technical skills. The experience boosted my confidence and prepared me well for competitive environments"</p>
+                            <div class="testimonial-rating">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="Pratim.png"
+                                    alt="Amit Kumar">
+                            </div>
+                            <div class="author-info">
+                                <h4>Pratim V. Thakare</h4>
+                                <p>Antarnad Club, Treasurer</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Duplicate testimonials for infinite scroll -->
+                    <!-- Testimonial 1 Clone -->
+                    <div class="testimonial-card glass-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                                </svg>
+                            </div>
+                            <p class="testimonial-text">"With the help of Projixo, our team won the Community Engagement Program Competition in our 3rd year. Their guidance, technical support, and clear, well-structured approach played a key role in shaping our project successfully from idea to execution. The mentorship we received greatly improved the overall quality and impact of our work. Highly recommended!"</p>
+                            <div class="testimonial-rating">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="Sanket.png"
+                                    alt="Rahul Sharma">
+                            </div>
+                            <div class="author-info">
+                                <h4>Sanket N. Thakare</h4>
+                                <p>Vice-Chairman (Student Chapter)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 Clone -->
+                    <div class="testimonial-card glass-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                                </svg>
+                            </div>
+                            <p class="testimonial-text">"Projixo played a crucial role in helping me win the Web Development Competition. Their technical guidance, structured approach, and strong attention to detail made a significant difference throughout the development process. From planning to final execution, their support ensured a high-quality outcome. I highly recommend Projixo to anyone aiming for excellence in web development!"</p>
+                            <div class="testimonial-rating">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="Anand.png"
+                                    alt="Priya Patel">
+                            </div>
+                            <div class="author-info">
+                                <h4>Anand Ingle</h4>
+                                <p>AI&DS Student, PRPCEM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 Clone -->
+                    <div class="testimonial-card glass-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                                </svg>
+                            </div>
+                            <p class="testimonial-text">"With the guidance and technical support from Projixo, I successfully qualified for the hackathon round. Their structured mentorship, problem-solving approach, and attention to detail helped me develop a strong solution and improve my overall technical skills. The experience boosted my confidence and prepared me well for competitive environments."</p>
+                            <div class="testimonial-rating">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFD700">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="Pratim.png"
+                                    alt="Amit Kumar">
+                            </div>
+                            <div class="author-info">
+                                <h4>Pratim V. Thakare</h4>
+                                <p>Antarnad Club, Treasurer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Testimonial Indicators -->
+            <div class="testimonial-indicators">
+                <button class="indicator active" data-index="0"></button>
+                <button class="indicator" data-index="1"></button>
+                <button class="indicator" data-index="2"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founders Section -->
+    <section class="founders-section" id="founders">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Leadership</span>
+                <h2 class="section-title">Meet Our <span class="gradient-text">Founders</span></h2>
+                <p class="section-subtitle">Passionate technologists driving innovation</p>
+            </div>
+            <div class="founders-grid">
+                <!-- Founder 1 -->
+                <div class="founder-card glass-card animate-on-scroll">
+                    <div class="founder-image">
+                        <!-- Replace the src with your actual founder image -->
+                        <img src="Amay.png" alt="Founder 1 - GDG President" class="founder-img"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="image-placeholder" style="display: none;">
+                            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1">
+                                <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+                                <circle cx="12" cy="7" r="4" />
+                            </svg>
+                        </div>
+                        <div class="founder-glow"></div>
+                    </div>
+                    <div class="founder-info">
+                        <h3>Amay Chinchmalatpure</h3>
+                        <p class="founder-role">GDG President</p>
+                        <p class="founder-bio">Leading technology initiatives and fostering developer communities.
+                            Passionate about building innovative solutions that make a difference in the tech
+                            ecosystem.
+                        </p>
+                        <div class="founder-socials">
+                            <!-- LinkedIn -->
+                            <a href="https://www.linkedin.com/in/amy716?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                                class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                                </svg>
+                            </a>
+                            <!-- Phone/Call -->
+                            <a href="tel:+917020859930" class="social-link" aria-label="Call">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Founder 2 -->
+                <div class="founder-card glass-card animate-on-scroll">
+                    <div class="founder-image">
+                        <!-- Replace the src with your actual founder image -->
+                        <img src="Faraz_khan.png" alt="Founder 2 - E-Cell President" class="founder-img"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="image-placeholder" style="display: none;">
+                            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1">
+                                <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+                                <circle cx="12" cy="7" r="4" />
+                            </svg>
+                        </div>
+                        <div class="founder-glow"></div>
+                    </div>
+                    <div class="founder-info">
+                        <h3>Faraz Khan</h3>
+                        <p class="founder-role">E-Cell President</p>
+                        <p class="founder-bio">Driving entrepreneurial spirit and business innovation. Expert in
+                            transforming ideas into successful ventures with strategic vision and technical
+                            expertise.
+                        </p>
+                        <div class="founder-socials">
+                            <!-- LinkedIn -->
+                            <a href="https://www.linkedin.com/in/faraz-khan-khan-398a95290" class="social-link"
+                                target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                                </svg>
+                            </a>
+                            <!-- Phone/Call -->
+                            <a href="tel:+919970568346" class="social-link" aria-label="Call">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Process Section -->
+    <section class="process-section" id="process">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">How We Work</span>
+                <h2 class="section-title">Our <span class="gradient-text">Work Process</span></h2>
+                <p class="section-subtitle">A streamlined approach to delivering excellence</p>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step animate-on-scroll">
+                    <div class="step-number">01</div>
+                    <div class="step-content glass-card">
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" />
+                                <polyline points="14 2 14 8 20 8" />
+                                <line x1="16" y1="13" x2="8" y2="13" />
+                                <line x1="16" y1="17" x2="8" y2="17" />
+                            </svg>
+                        </div>
+                        <h3>Application Submission</h3>
+                        <p>Submit your project requirements through our form with all necessary details.</p>
+                    </div>
+                </div>
+                <div class="process-step animate-on-scroll">
+                    <div class="step-number">02</div>
+                    <div class="step-content glass-card">
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+                            </svg>
+                        </div>
+                        <h3>Customer Call</h3>
+                        <p>Our expert team contacts you to understand your vision and requirements better.</p>
+                    </div>
+                </div>
+                <div class="process-step animate-on-scroll">
+                    <div class="step-number">03</div>
+                    <div class="step-content glass-card">
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" />
+                            </svg>
+                        </div>
+                        <h3>Requirement Discussion</h3>
+                        <p>Detailed discussion to finalize features, technologies, and project scope.</p>
+                    </div>
+                </div>
+                <div class="process-step animate-on-scroll">
+                    <div class="step-number">04</div>
+                    <div class="step-content glass-card">
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <line x1="12" y1="1" x2="12" y2="23" />
+                                <path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" />
+                            </svg>
+                        </div>
+                        <h3>Minimal Cost Estimation</h3>
+                        <p>Transparent and affordable pricing based on project complexity and requirements.</p>
+                    </div>
+                </div>
+                <div class="process-step animate-on-scroll">
+                    <div class="step-number">05</div>
+                    <div class="step-content glass-card">
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                                <polyline points="22 4 12 14.01 9 11.01" />
+                            </svg>
+                        </div>
+                        <h3>Project Confirmation</h3>
+                        <p>Final confirmation and agreement on deliverables, timeline, and milestones.</p>
+                    </div>
+                </div>
+                <div class="process-step animate-on-scroll">
+                    <div class="step-number">06</div>
+                    <div class="step-content glass-card">
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="16 18 22 12 16 6" />
+                                <polyline points="8 6 2 12 8 18" />
+                            </svg>
+                        </div>
+                        <h3>Development Phase</h3>
+                        <p>Our experts begin building your project with regular progress updates.</p>
+                    </div>
+                </div>
+                <div class="process-step animate-on-scroll final-step">
+                    <div class="step-number">07</div>
+                    <div class="step-content glass-card">
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4" />
+                                <polyline points="7 10 12 15 17 10" />
+                                <line x1="12" y1="15" x2="12" y2="3" />
+                            </svg>
+                        </div>
+                        <h3>Delivery</h3>
+                        <p>Complete project delivery with all components:</p>
+                        <ul class="delivery-list">
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Project Repository
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Project Report
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Guidance & Support
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+                <p class="section-subtitle">Find answers to common questions about our services</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item glass-card animate-on-scroll">
+                    <button class="faq-question">
+                        <span>What types of projects do you offer?</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="12" y1="5" x2="12" y2="19" />
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We offer a comprehensive range of projects including Final Year Projects
+                            (Major/Minor/Mini),
+                            AI-Based Projects, Hackathon Projects, Company-Based Projects, Science Exhibition
+                            Projects,
+                            Full-Stack Development, Website Development, Data Science & Analytics Projects,
+                            Real-Time
+                            Systems, and Database Projects. Each project is customized to meet your specific
+                            requirements.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card animate-on-scroll">
+                    <button class="faq-question">
+                        <span>How are the projects priced?</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="12" y1="5" x2="12" y2="19" />
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our pricing is transparent and based on project complexity, technology stack, timeline,
+                            and
+                            specific requirements. We provide a detailed cost estimation after understanding your
+                            needs.
+                            We pride ourselves on offering competitive and affordable pricing without compromising
+                            on
+                            quality.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card animate-on-scroll">
+                    <button class="faq-question">
+                        <span>Can I get support while working on a project?</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="12" y1="5" x2="12" y2="19" />
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely! We provide comprehensive support throughout your project journey. This
+                            includes
+                            technical guidance, doubt clearing sessions, help with understanding the code, and
+                            assistance with presentations. Our support continues even after project delivery until
+                            your
+                            final submission.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card animate-on-scroll">
+                    <button class="faq-question">
+                        <span>Are the projects suitable for academic submissions?</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="12" y1="5" x2="12" y2="19" />
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, all our projects are designed to meet academic standards and requirements. We ensure
+                            proper documentation, clean code structure, and comprehensive reports suitable for
+                            university submissions. Each project is unique and plagiarism-free.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card animate-on-scroll">
+                    <button class="faq-question">
+                        <span>What is included in a project package?</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="12" y1="5" x2="12" y2="19" />
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our project packages include: Complete source code with documentation, Project report (as
+                            per
+                            academic format), PowerPoint presentation, Database scripts, Setup and installation
+                            guide,
+                            User manual, Free modifications (within scope), and Post-delivery support.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card animate-on-scroll">
+                    <button class="faq-question">
+                        <span>Is guidance provided during the project?</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="12" y1="5" x2="12" y2="19" />
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we provide dedicated guidance throughout the project. This includes explaining the
+                            project architecture, code walkthrough sessions, helping you understand each module, and
+                            preparing you for viva or presentations. We ensure you have complete knowledge of your
+                            project.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="#" class="footer-logo">
+                            <!-- Image Logo -->
+                            <img src="Projixo_logo.png" alt="Projixo Logo" class="footer-logo-img">
+                            <span class="logo-text">Projixo</span>
+                        </a>
+                        <p class="footer-description">Turning ideas into industry-ready software projects. Your
+                            trusted
+                            partner for academic, hackathon, and enterprise solutions.</p>
+                        <div class="footer-socials">
+                            <!-- Instagram -->
+                            <a href="https://www.instagram.com/projixo_technologies?igsh=YXVwaHprYmVlM2Ji"
+                                class="social-icon" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                                </svg>
+                            </a>
+                            <!-- Facebook -->
+                            <a href="https://www.facebook.com/share/1AFPUYqQf7/" class="social-icon"
+                                aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                                </svg>
+                            </a>
+                            <!-- LinkedIn -->
+                            <a href="https://www.linkedin.com/company/projixo" class="social-icon" aria-label="LinkedIn"
+                                target="_blank" rel="noopener noreferrer">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                                </svg>
+                            </a>
+                            <!-- WhatsApp -->
+                            <a href="https://wa.me/917020859930?text=Hello%20Projixo!%20I%27m%20interested%20in%20your%20services."
+                                class="social-icon" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#projects">Projects</a></li>
+                            <li><a href="#order">Order Now</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#services">Final Year Projects</a></li>
+                            <li><a href="#services">AI Projects</a></li>
+                            <li><a href="#services">Full-Stack Development</a></li>
+                            <li><a href="#services">Data Science</a></li>
+                            <li><a href="#services">Hackathon Solutions</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-contact">
+                        <h4>Contact Us</h4>
+                        <div class="contact-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                            <span>Anand Sagar-Gate no. 5, Pote Township(Kathora), Amravati</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                            <span>projixotechnologies@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+                            </svg>
+                            <span>+91 70208 59930</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 Projixo. All rights reserved. | Turning Ideas into Industry-Ready Software Projects
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15" />
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
